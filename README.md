@@ -2,6 +2,8 @@
 
 **Do markets move together?** Korrelate is a free, educational website that shows how stocks, gold, bonds, currencies and crypto relate to each other, and explains what correlation means to someone who has never heard of it.
 
+**Live site: [korrelate.vercel.app](https://korrelate.vercel.app)**
+
 *[Version française](README.fr.md)*
 
 ![The correlations page: a grid of correlations and the reading of one pair](docs/correlations.png)
